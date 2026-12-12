@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.venv-docs/
+site/
+.cache/
+dataset/
+data/
+*.json
+!examples/*.json
+*_vision_report.csv
+*_with_class.csv

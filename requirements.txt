@@ -1,0 +1,15 @@
+# Full analysis pipeline (src/). The synthetic example needs only
+# the Python 3 standard library.
+pandas>=1.5
+numpy>=1.23
+matplotlib>=3.6
+wordcloud>=1.9
+requests>=2.31
+tld>=0.13
+scikit-learn>=1.2
+umap-learn>=0.5
+nltk>=3.8
+tweet-preprocessor>=0.6
+google-cloud-vision>=3.4
+Pillow>=9.0
+seaborn>=0.12
